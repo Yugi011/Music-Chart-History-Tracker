@@ -1,4 +1,4 @@
-# Cartelera Musical Chart Explorer (This is a DSA group project)
+# Cartelera Musical Chart Explorer (This is a DSA class group project)
 
 **CCOM 4005 - Data Structures, Fall 2026 - Project 3: Music Chart History Tracker**
 
