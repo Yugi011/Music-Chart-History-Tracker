@@ -1,0 +1,6 @@
+# Build output
+explorer
+test_a
+test_b
+*.exe
+*.o
