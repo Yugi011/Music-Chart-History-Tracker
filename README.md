@@ -111,6 +111,9 @@ This would matter when identifying an artist's songs as a lead artist rather tha
 
 ## 7. Known issues
 
-Option 10 uses lifetime chart statistics, so a song that charted in the selected range can win its genre because of chart weeks outside that range.
-
-
+- `SongKey` comparisons are case-sensitive, so searches must match capitalization.
+- The `to_lower` function only handles ASCII characters and does not fully support accented characters.
+- The `byArtist` index does not distinguish lead artists from featured collaborators.
+- Option 10 uses lifetime chart statistics, so a song that charted in the selected range can win its genre because of chart weeks outside that range.
+- Section 2 of option 10 is displayed alphabetically rather than by count.
+- Option 6 requires an exact artist name match.

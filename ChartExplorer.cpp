@@ -691,7 +691,7 @@ static void show_song_stats(const SongIndex& songs)
     else{
         cout<<"  Cancelling operation...\n";
         return;
-    }
+    }   
 
 }
 
@@ -735,7 +735,7 @@ static void show_songs_by_artist(const SongIndex& songs)
     if(songs.has_artist(artist))
     {
         vector<SongKey> artistSongs = songs.songs_by_artist(artist);
-        cout<<artist<<" has "<<(int)artistSongs.size()<<" songs.\n";
+        cout<<artist<<" has "<<(int)artistSongs.size()<< (artistSongs.size() == 1 ? " song" : " songs") <<"\n";
         for(const auto& song  : artistSongs)
         {
             cout<<"  "<<fit(song.title,34)<< "  " << song.artist << '\n'; 
@@ -748,6 +748,7 @@ static void show_songs_by_artist(const SongIndex& songs)
         return;
     }
 }
+
 
 
 /* ==================================================================== */
